@@ -10,7 +10,7 @@ description: Operate SiYuan Note CLI (siyuan) to manage workspaces, notebooks, d
 SiYuan Note provides a CLI (`siyuan`) to manage workspaces, notebooks, documents, blocks, and more.
 The binary must be available on `PATH` (verify with `siyuan --version`).
 
-> **CLI Version:** v3.8.10. Commands shown below reflect this version.
+> **CLI Version:** v3.8.11. Commands shown below reflect this version.
 
 > **Note:** If `siyuan` is not found on `PATH`, try `SiYuan-Kernel` as the alternative command name.
 
