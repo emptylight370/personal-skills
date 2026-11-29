@@ -116,7 +116,7 @@ These flags are available on every subcommand:
 |------|-------------|
 | `-w, --workspace <path>` | Workspace path (required for all commands except `workspace`; optional for `serve`, which defaults to the default workspace). |
 | `-f, --format <table\|json>` | Output format (default: `table`) |
-| `-v, --log-level <string>` | Log level: off | trace | debug | info | warn | error | fatal (defaults to conf.json system.logLevel) |
+| `-v, --log-level <string>` | Log level: `off` / `trace` / `debug` / `info` / `warn` / `error` / `fatal` (defaults to conf.json system.logLevel) |
 | `--dry-run` | Validate and print what would happen without making changes |
 | `--home-dir <path>` | Base directory for user configuration (defaults to the system user home) |
 

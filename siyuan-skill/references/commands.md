@@ -12,7 +12,7 @@ These flags are available on every subcommand (global flags):
 |------|-------------|
 | `-f, --format <table\|json>` | Output format (default: `table`) |
 | `-h, --help` | Show help |
-| `-v, --log-level <string>` | Log level: off | trace | debug | info | warn | error | fatal (defaults to conf.json system.logLevel) |
+| `-v, --log-level <string>` | Log level: `off` / `trace` / `debug` / `info` / `warn` / `error` / `fatal` (defaults to conf.json system.logLevel) |
 | `--version` | Print version |
 | `-w, --workspace <path>` | Workspace path (required for all commands except `workspace`) |
 | `--dry-run` | Dry run mode: validate and print what would happen without making changes |
