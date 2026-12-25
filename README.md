@@ -94,4 +94,4 @@ cp -r /tmp/personal-skills/siyuan-skill <project>/.agents/skills/
 
 ### [siyuan-skill](./siyuan-skill)
 
-通过命令行工具（`siyuan`）操作思源笔记，支持管理笔记本、文档、块、SQL 查询、搜索、导入导出、资源、属性、书签、标签、历史、引用、仓库快照、同步等。
+通过命令行工具（`siyuan`）操作思源笔记，支持管理笔记本、文档、块、SQL 查询、搜索、导入导出、资源、属性、书签、标签、历史、引用、仓库快照、同步、数据库属性视图、模板、闪卡复习、集市插件、工作区 skill、PDF/图片媒体、HTTP/网络请求等。

@@ -1,6 +1,6 @@
 ---
 name: siyuan-skill
-description: Operate SiYuan Note CLI (siyuan) to manage workspaces, notebooks, documents, blocks, SQL queries, search, export/import, assets, attributes, bookmarks, tags, history, refs, repo snapshots, sync, serve, database attribute views, templates, outlines, and system info. Use this skill when the user mentions SiYuan, 思源笔记, or asks to query/manipulate SiYuan data via CLI. The skill enforces the correct workflow - discover workspaces first, then target a specific workspace for all subsequent commands.
+description: Operate SiYuan Note CLI (siyuan) to manage workspaces, notebooks, documents, blocks, SQL queries, search, export/import, assets, attributes, bookmarks, tags, history, refs, repo snapshots, sync, serve, database attribute views, templates, outlines, flashcards, Bazaar packages, workspace skills, PDF/image media, HTTP/web requests, unzip, and system info. Use this skill when the user mentions SiYuan, 思源笔记, or asks to query/manipulate SiYuan data via CLI. The skill enforces the correct workflow - discover workspaces first, then target a specific workspace for all subsequent commands.
 ---
 
 # SiYuan Note CLI Skill
@@ -10,7 +10,7 @@ description: Operate SiYuan Note CLI (siyuan) to manage workspaces, notebooks, d
 SiYuan Note provides a CLI (`siyuan`) to manage workspaces, notebooks, documents, blocks, and more.
 The binary must be available on `PATH` (verify with `siyuan --version`).
 
-> **CLI Version:** v3.8.11. Commands shown below reflect this version.
+> **CLI Version:** v3.9.1. Commands shown below reflect this version.
 
 > **Note:** If `siyuan` is not found on `PATH`, try `SiYuan-Kernel` as the alternative command name.
 
@@ -132,12 +132,12 @@ These flags are available on every subcommand:
 | `siyuan notebook` | `list`, `create`, `open`, `close`, `rename`, `remove`, `set-icon`, `random-icon` |
 | `siyuan document` | `list`, `get`/`info`, `create`, `rename`, `move`, `duplicate`, `remove`, `search` |
 | `siyuan block` | `get`, `children`, `insert`, `append`, `prepend`, `update`, `delete`, `move`, `stat`, `dom`, `kramdown`, `breadcrumb`, `batch-get`, `batch-kramdown` |
-| `siyuan sql "<stmt>"` | (direct) |
+| `siyuan sql "<stmt>"` | `schema` (plus direct statement execution) |
 | `siyuan search <query>` | (direct, with flags) |
 | `siyuan export` | `md`, `html`, `docx`, `sy`, `md-zip`, `preview`, `data` |
 | `siyuan import` | `md`, `sy`, `data` |
 | `siyuan dailynote` | `create`, `append`, `prepend` |
-| `siyuan asset` | `unused`, `clean`, `stat`, `upload` |
+| `siyuan asset` | `unused`, `clean`, `stat`, `upload`, `create-html` |
 | `siyuan attr` | `get`, `set`, `batch-get` |
 | `siyuan bookmark` | `list`, `labels`, `rename`, `remove` |
 | `siyuan tag` | `list`, `rename`, `remove` |
@@ -145,12 +145,20 @@ These flags are available on every subcommand:
 | `siyuan ref` | `backlinks`, `mentions`, `refresh` |
 | `siyuan repo` | `list`, `create`, `diff`, `checkout`, `tag`, `untag`, `purge`, `search`, `file` |
 | `siyuan sync` | `pull`, `push`, `status` |
-| `siyuan database` | `search`, `get`, `keys`, `render`, `unused`, `clean`, `key`, `item` |
-| `siyuan file` | `list`, `read`, `write`, `copy`, `rename`, `delete`, `find`, `grep`, `stat` |
+| `siyuan database` | `search`, `get`, `keys`, `render`, `unused`, `clean`, `create`, `key`, `item`, `items`, `sub-items`, `view` |
+| `siyuan file` | `list`, `read`, `write`, `edit`, `copy`, `rename`, `delete`, `find`, `grep`, `stat` |
 | `siyuan inbox` | `list`, `get`, `convert` |
 | `siyuan outline` | `get` |
-| `siyuan template` | `search`, `get`, `create`, `save-as`, `render`, `remove` |
-| `siyuan system` | `current-time`, `fonts` |
+| `siyuan template` | `search`, `get`, `create`, `update`, `save-as`, `render`, `remove` |
+| `siyuan bazaar` | `list`, `installed`, `readme`, `install`, `install-local`, `uninstall`, `update`, `update-all`, `updates`, `enable`, `disable` |
+| `siyuan flashcard` | `list-review-sets`, `get-review-set`, `get-stats`, `query-cards`, `add-cards`, `update-card`, `remove-cards` |
+| `siyuan http-request` | `get`, `post`, `put`, `patch`, `delete` |
+| `siyuan image` | `list`, `analyze`, `generate` |
+| `siyuan pdf` | `list`, `preview`, `extract` |
+| `siyuan skill` | `list`, `load`, `install`, `save`, `status`, `rename`, `remove`, `check-update` |
+| `siyuan unzip` | (direct, with flags) |
+| `siyuan web` | `fetch`, `search` |
+| `siyuan system` | `current-time`, `fonts`, `version`, `workspace` |
 | `siyuan serve` | (direct, with flags) |
 | `siyuan completion` | `bash`, `fish`, `powershell`, `zsh` |
 

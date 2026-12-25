@@ -94,4 +94,4 @@ Clarify and confirm user requirements before implementation: the agent infers th
 
 ### [siyuan-skill](./siyuan-skill)
 
-Operate SiYuan Note via the command-line tool (`siyuan`), supporting management of notebooks, documents, blocks, SQL queries, search, import/export, assets, attributes, bookmarks, tags, history, refs, repo snapshots, sync, and more.
+Operate SiYuan Note via the command-line tool (`siyuan`), supporting management of notebooks, documents, blocks, SQL queries, search, import/export, assets, attributes, bookmarks, tags, history, refs, repo snapshots, sync, database attribute views, templates, flashcard reviews, Bazaar packages, workspace skills, PDF/image media, and HTTP/web requests.
